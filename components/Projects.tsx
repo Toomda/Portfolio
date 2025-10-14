@@ -3,7 +3,7 @@
 import { motion } from 'framer-motion'
 import { useInView } from 'framer-motion'
 import { useRef } from 'react'
-import { Fish, Video, Image as ImageIcon, Gamepad2 } from 'lucide-react'
+import { Fish, Video, Image as ImageIcon, Gamepad2, GraduationCap } from 'lucide-react'
 
 const projects = [
   {
@@ -33,6 +33,12 @@ const projects = [
     icon: Gamepad2,
     color: 'from-orange-400 to-red-500',
     bgColor: 'bg-orange-50'
+  },{
+    title: 'Minecraft Modding Course',
+    description: 'An online course teaching how to create Minecraft Fabric 1.21.4 mods from scratch.',
+    icon: GraduationCap,
+    color: 'from-green-400 to-blue-500',
+    bgColor: 'bg-green-50'
   },
 ]
 

@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion'
 import Image from 'next/image'
-import { Github, Twitter } from 'lucide-react'
+import { Github, GraduationCap, Twitter } from 'lucide-react'
 
 const Header = () => {
   return (
@@ -80,6 +80,16 @@ const Header = () => {
             whileTap={{ scale: 0.95 }}
           >
             <Github className="w-6 h-6 text-gray-600 group-hover:text-primary-600 transition-colors" />
+          </motion.a>
+          <motion.a
+            href="https://www.udemy.com/course/minecraft-fabric-campus-werde-minecraft-modding-experte/?referralCode=5D9147F3C4FCAE797345"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="social-link group"
+            whileHover={{ scale: 1.1 }}
+            whileTap={{ scale: 0.95 }}
+          >
+            <GraduationCap className="w-6 h-6 text-gray-600 group-hover:text-primary-600 transition-colors" />
           </motion.a>
         </motion.div>
       </div>
