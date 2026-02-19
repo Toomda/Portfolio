@@ -21,13 +21,6 @@ const projects = [
     bgColor: 'bg-purple-50'
   },
   {
-    title: 'Image Feedback Website',
-    description: 'A platform to upload images and receive feedback via pins.',
-    icon: ImageIcon,
-    color: 'from-emerald-400 to-teal-500',
-    bgColor: 'bg-emerald-50'
-  },
-  {
     title: 'Minecraft Mod Development',
     description: 'Custom Minecraft mods development.',
     icon: Gamepad2,

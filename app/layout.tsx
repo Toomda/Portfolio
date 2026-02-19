@@ -6,13 +6,13 @@ const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
   title: 'Tom Lucksted - Fullstack Developer',
-  description: 'Personal portfolio of Tom Lucksted, a 27-year-old fullstack developer specializing in React, Next.js, TypeScript, and mobile development.',
+  description: 'Personal portfolio of Tom Lucksted, a 28-year-old fullstack developer specializing in React, Next.js, TypeScript, and mobile development.',
   keywords: ['Tom Lucksted', 'Fullstack Developer', 'React', 'Next.js', 'TypeScript', 'Flutter', 'React Native'],
   authors: [{ name: 'Tom Lucksted' }],
   creator: 'Tom Lucksted',
   openGraph: {
     title: 'Tom Lucksted - Fullstack Developer',
-    description: 'Personal portfolio of Tom Lucksted, a 27-year-old fullstack developer',
+    description: 'Personal portfolio of Tom Lucksted, a 28-year-old fullstack developer',
     url: 'https://tomlucksted.com',
     siteName: 'Tom Lucksted Portfolio',
     locale: 'en_US',
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Tom Lucksted - Fullstack Developer',
-    description: 'Personal portfolio of Tom Lucksted, a 27-year-old fullstack developer',
+    description: 'Personal portfolio of Tom Lucksted, a 28-year-old fullstack developer',
     creator: '@tomlucksted',
   },
   robots: {

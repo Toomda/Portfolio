@@ -2,6 +2,7 @@ import Header from '@/components/Header'
 import Skills from '@/components/Skills'
 import Projects from '@/components/Projects'
 import Footer from '@/components/Footer'
+import CoreStrengths from '@/components/CoreStrengths'
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
       {/* Content */}
       <div className="relative z-10">
         <Header />
+        <CoreStrengths />
         <Skills />
         <Projects />
         <Footer />

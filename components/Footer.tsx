@@ -13,39 +13,10 @@ const Footer = () => {
         viewport={{ once: true }}
         className="text-center"
       >
-        {/* Social Links */}
-        <div className="flex justify-center space-x-4 mb-6">
-          <motion.a
-            href="https://x.com/TomLucksted"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="p-2 text-gray-400 hover:text-primary-600 transition-colors"
-            whileHover={{ scale: 1.1, rotate: 5 }}
-            whileTap={{ scale: 0.95 }}
-          >
-            <Twitter className="w-5 h-5" />
-          </motion.a>
-          <motion.a
-            href="https://github.com/Toomda"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="p-2 text-gray-400 hover:text-primary-600 transition-colors"
-            whileHover={{ scale: 1.1, rotate: -5 }}
-            whileTap={{ scale: 0.95 }}
-          >
-            <Github className="w-5 h-5" />
-          </motion.a>
-        </div>
 
         {/* Copyright */}
         <div className="flex items-center justify-center space-x-2 text-sm text-gray-500">
-          <span>© 2025 Tom Lucksted. All rights reserved.</span>
-          <motion.div
-            animate={{ scale: [1, 1.2, 1] }}
-            transition={{ duration: 1.5, repeat: Infinity }}
-          >
-            <Heart className="w-4 h-4 text-red-400 fill-current" />
-          </motion.div>
+          <span>© 2026 Tom Lucksted</span>
         </div>
 
         {/* Decorative Line */}
